@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103c5b">
+<title>John Tapia | Support Systems Engineer application for Runway</title>
+<meta name="description" content="John Tapia’s work supporting artists and building tools for support teams. Try a creative support prototype, review AI decisions and explore product support case studies.">
+<link rel="icon" href="assets/jt.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
+<main>
+<section class="hero" id="top" aria-label="Introduction">
+ <div class="cinema">
+  <img class="active" src="assets/field.webp" fetchpriority="high" alt="A figure wearing red looks up at a silver ring hovering over a meadow.">
+  <img src="assets/dune.webp" alt="A lone traveler crosses a dune under a giant red sun." aria-hidden="true">
+  <img src="assets/tide.webp" alt="A figure faces a luminous doorway on a dark beach." aria-hidden="true">
+ </div>
+ <header>
+  <a class="logo" href="#top" aria-label="John Tapia home"><img src="assets/jt.svg" alt=""></a>
+  <nav id="nav" aria-label="Portfolio"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+  <a class="pill contact" href="#contact">Get in touch <i data-i="out"></i></a>
+  <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><i data-i="menu"></i></button>
+ </header>
+ <div class="intro">
+  <p class="label">Portfolio for Runway</p>
+  <h1>John Tapia</h1>
+  <p class="role">Support Systems Engineer</p>
+  <div class="actions">
+   <button class="pill filled" id="play" aria-haspopup="dialog"><i data-i="play"></i>Play reel <span>00:50</span></button>
+   <a class="pill resume" href="assets/John-Tapia-Resume.pdf" download="John-Tapia-Resume.pdf">Résumé <i data-i="download"></i></a>
+  </div>
+ </div>
+ <div class="edge">
+  <a class="scroll" href="#work"><i data-i="down"></i><span>Scroll to explore</span></a>
+  <div class="selector" role="group" aria-label="Concept art gallery">
+   <button class="round prev" aria-label="Previous scene"><i data-i="left"></i></button>
+   <div class="strip">
+    <button aria-label="Scene 1, Field" aria-pressed="true"><img src="assets/field.webp" alt=""></button>
+    <button aria-label="Scene 2, Dune" aria-pressed="false"><img src="assets/dune.webp" alt=""></button>
+    <button aria-label="Scene 3, Tide" aria-pressed="false"><img src="assets/tide.webp" alt=""></button>
+   </div>
+   <button class="round next" aria-label="Next scene"><i data-i="right"></i></button>
+  </div>
+ </div>
+</section>
+<section id="work" class="page">
+ <div class="heading"><h2>Selected work</h2><a class="textlink" href="https://github.com/fpvjohnt">GitHub <i data-i="out"></i></a></div>
+ <div class="gallery">
+  <button data-open="frame" aria-haspopup="dialog">
+   <span class="cover"><img src="assets/field.webp" alt=""><span>01 / Prototype</span></span>
+   <span class="title">Frame Check <i data-i="out"></i></span>
+   <span class="desc">A creator’s clip looks frozen. Test which cases need a new prompt and which need a support engineer.</span>
+  </button>
+  <button data-open="relay" aria-haspopup="dialog">
+   <span class="cover"><img src="assets/dune.webp" alt=""><span>02 / Interactive demo</span></span>
+   <span class="title">Relay AI <i data-i="out"></i></span>
+   <span class="desc">Route a ticket, repair a failed invoice and see what a reviewer can verify before approval.</span>
+  </button>
+  <button data-open="metrics" aria-haspopup="dialog">
+   <span class="cover"><img src="assets/tide.webp" alt=""><span>03 / Case study</span></span>
+   <span class="title">Ticket verification <i data-i="out"></i></span>
+   <span class="desc">How I check service reports across 400 stores against the tickets behind the numbers.</span>
+  </button>
+ </div>
+</section>
+<section class="page split" id="experience">
+ <div><h2>Experience</h2><a class="textlink" href="assets/John-Tapia-Resume.pdf" download="John-Tapia-Resume.pdf">Download résumé <i data-i="download"></i></a></div>
+ <div class="jobs">
+  <article><div><h3>Nordstrom</h3><span>2025 – Present</span></div><h4>Systems Analyst II, AP Technology</h4>
+   <p>When a vendor API slowed down, I traced the failures in Airflow logs, adjusted timeouts and spaced retries further apart. After moving five pipelines to Airflow, I verified that 700+ BigQuery jobs ran without failure in the first two days and that retries produced no duplicate rows.</p></article>
+  <article><div><h3>Cintoo</h3><span>2022 – 2024</span></div><h4>Technical Support Lead</h4>
+   <p>I set up support for a 3D scanning platform serving about 2,000 customers. I built a documentation chatbot with the OpenAI API, launched a Freshdesk help center and used SQL and Tableau to track response time, resolution time and customer satisfaction.</p></article>
+  <article><div><h3>Autodesk</h3><span>2021 – 2022</span></div><h4>Production Support Engineer III · Contract</h4>
+   <p>A visual effects studio reported a persistent slowdown in ShotGrid. Working with engineering and AWS, I traced it to a studio-wide display setting. I also resolved about 760 cases from a backlog of 2,000 while handling new requests.</p></article>
+  <article><div><h3>VFX &amp; post-production</h3><span>2017 – 2021</span></div><h4>Moving Picture Company, Scanline VFX and Swing Set Productions</h4>
+   <p>I troubleshot render failures, supported remote workstations for about 300 artists and managed Frame.io access for editors.</p></article>
+ </div>
+</section>
+<section id="about" class="page split">
+ <h2>Why Runway</h2>
+ <div><p class="statement">I’ve been on the other end of a call from an artist waiting for a render.</p>
+ <p>What they need first is a way to finish the shot. Sometimes that means changing a setting. Sometimes it means getting a reproducible bug to the right engineer. My work in visual effects taught me how to tell the difference.</p>
+ <p>At Runway, I’d bring that judgment to the support agent. I’d start with repeat contacts, find out where the first answer fell short and turn those cases into tests for the next release.</p></div>
+</section>
+<footer id="contact">
+ <div class="page">
+ <p class="label">Murrieta, California</p>
+ <a class="mail" href="mailto:johntapia.ai@gmail.com">johntapia.ai@gmail.com <i data-i="out"></i></a>
+ <div class="bottom"><a href="https://www.linkedin.com/in/jtapia377/">LinkedIn <i data-i="out"></i></a><a href="https://github.com/fpvjohnt">GitHub <i data-i="out"></i></a><span>Films made with Runway · Stills made with OpenAI ImageGen</span><a class="round" href="#top" aria-label="Back to top"><i data-i="up"></i></a></div>
+ </div>
+</footer>
+</main>
+<dialog id="reel" aria-label="John Tapia’s films and highlights">
+ <div class="player">
+  <div class="caption"><span id="playing" aria-live="polite">Rooftop</span><span class="credit">John Tapia / Runway</span><button class="round close" aria-label="Close reel"><i data-i="close"></i></button></div>
+  <video controls playsinline preload="none" src="assets/films.mp4" aria-label="A comic rooftop chase, a fighter jet explosion, a fictional wave striking Seattle, an F1 driver repairing her car and a chrome ring above a meadow"></video>
+  <div class="chapters" role="group" aria-label="Jump to a scene">
+   <button data-cue="0" aria-pressed="true"><small>01</small> Rooftop</button>
+   <button data-cue="10" aria-pressed="false"><small>02</small> Shockwave</button>
+   <button data-cue="20" aria-pressed="false"><small>03</small> Seattle</button>
+   <button data-cue="30" aria-pressed="false"><small>04</small> Pit Lane</button>
+   <button data-cue="40" id="orbit-cue" aria-pressed="false"><small>05</small> Orbit</button>
+   <button id="career" aria-pressed="false"><i data-i="play"></i> Career highlights</button>
+  </div>
+ </div>
+</dialog>
+<dialog id="project" aria-labelledby="case-title"><div class="sheet">
+ <button class="round close" aria-label="Close project"><i data-i="close"></i></button>
+ <div class="case"></div>
+</div></dialog>
+<template id="frame">
+ <p class="label">01 / Interactive prototype</p>
+ <h2 id="case-title">Frame Check</h2>
+ <p>A creator writes, “I wanted the ring to rotate, but the whole shot looks frozen.” Before suggesting another generation, I’d check whether the clip finished, what the prompt asked for and what moved.</p>
+ <div class="sample"><img src="assets/field.webp" alt="The example shot of the chrome ring."><div><b>Sample ticket · F-017</b><span>“I’m on a deadline. Do I have to run it again?”</span></div></div>
+ <div class="review">
+ <p><b>Review the real shot</b></p>
+ <p>Compare the shape of the opening at three points in <i>Orbit</i>. Reflections can move even if the ring stays still. Choose what you see under Clip review to test the response.</p>
+ <div class="frames"><figure><img src="assets/review0.webp" alt="Start frame of Orbit"><figcaption>Start</figcaption></figure><figure><img src="assets/review1.webp" alt="Middle frame of Orbit"><figcaption>Middle</figcaption></figure><figure><img src="assets/review2.webp" alt="End frame of Orbit"><figcaption>End</figcaption></figure></div>
+ <button class="textlink viewShot"><i data-i="play"></i> Watch Orbit</button>
+ </div>
+ <form id="triage">
+ <fieldset><legend>Change the evidence</legend>
+ <label>Job status<select name="job"><option value="done">Completed</option><option value="failed">Failed</option><option value="waiting">Processing</option></select></label>
+ <label>Motion request<select name="prompt"><option value="clear">“The ring rotates slowly.”</option><option value="static">“A ring in a meadow.”</option></select></label>
+ <label>Clip review<select name="motion"><option value="still">Ring stays still</option><option value="moves">Ring rotates</option><option value="uncertain" selected>Rotation is unclear</option><option value="unknown">No clip to inspect</option></select></label>
+ <label><input type="checkbox" name="charge"> Creator also reports a charge</label>
+ </fieldset>
+ <div class="result" role="status"></div>
+ <div class="tools"><button class="pill dark" type="button" id="check">Run routing tests</button><button type="reset" class="textlink">Reset</button></div>
+ <output id="checks" aria-live="polite"></output>
+ </form>
+ <details><summary>Proposed Runway workflow</summary>
+ <p>Feed the meadow still and a motion prompt into an image-to-video node. Give the resulting clip and the same prompt to a Gemini node. Ask it to compare the ring at the beginning, middle and end, distinguishing rotation from camera movement.</p>
+ <p>Keep uncertain results for human review. Compare each verdict with a person’s label before using it to draft replies. A false pass could send someone back to a broken shot.</p></details>
+ <p class="note">The frames come from the Runway reel. The ticket is fictional. This prototype uses your observations and local rules. It never contacts a customer or changes an account.</p>
+</template>
+<template id="relay">
+ <p class="label">02 / Interactive demo</p>
+ <h2 id="case-title">Relay AI</h2>
+ <p>I built a browser-based tool that lets a reviewer follow a workflow from its original input through a retry or approval. It runs five workflows locally on sample data.</p>
+ <h3>Test the handoff</h3>
+ <p>In <b>Run workflow</b>, choose <b>Support ticket triage</b>. Compare “I was charged twice” with “Site down!” A small text classifier recommends a queue. Urgent or ambiguous tickets go to a person for review.</p>
+ <h3>Break an invoice</h3>
+ <p>Choose <b>Invoice processing</b> and remove the total. Run it, then use <b>Edit &amp; retry</b> to restore the sample. Check Run history for both attempts. A valid invoice still requires approval and no money moves.</p>
+ <div class="tools"><a class="pill dark" href="assets/relay.html" target="_blank" rel="noopener">Launch demo <i data-i="out"></i></a><a class="textlink" href="https://github.com/fpvjohnt/relay-ai-command-center">Source &amp; tests <i data-i="out"></i></a></div>
+</template>
+<template id="metrics">
+ <p class="label">03 / Nordstrom</p>
+ <h2 id="case-title">Ticket verification</h2>
+ <p>My Tableau dashboards cover ticket volume, time to resolution, SLA compliance and customer satisfaction across 400 stores. When a report and the live queue disagree, I need to know which records account for the gap.</p>
+ <h3>Check the source</h3>
+ <p>I built read-only agents using Claude Code and 14 MCP connectors. The agents cite ServiceNow and Jira records, check each figure two ways and surface discrepancies with BigQuery.</p>
+ <h3>Reproduce the discrepancy</h3>
+ <p>Here’s a small example of what I look for. An update to one ticket can inflate volume if a query counts rows instead of tickets.</p>
+ <div class="example"><b>Illustrative records</b><div class="events"></div><label><input type="checkbox" id="duplicate" checked> Include a second update to ticket 102</label><p role="status" class="counts"></p></div>
+ <p>For ticket volume, I’d compare <code>COUNT(DISTINCT ticket_id)</code> with the live queue over the same time window. Counting updates answers a different question.</p>
+ <a class="textlink" href="https://github.com/fpvjohnt/pumpkin-number-checker">Related project on GitHub <i data-i="out"></i></a>
+</template>
+<script src="assets/offline.js"></script>
+</body>
+</html>
+
